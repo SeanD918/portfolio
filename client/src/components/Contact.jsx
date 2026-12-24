@@ -80,18 +80,17 @@ export default function Contact() {
     color: 'transparent'
   };
 
-  const inputClass = `w-full border rounded-lg p-4 text-[15px] outline-none transition-all font-body-md ${
-    isDark
+  const inputClass = `w-full border rounded-lg p-4 text-[15px] outline-none transition-all font-body-md ${isDark
       ? 'bg-white/5 border-white/10 focus:border-primary-fixed-dim text-white placeholder:text-on-surface-variant/40'
       : 'bg-white border-gray-200 focus:border-brand-blue text-gray-900 placeholder:text-gray-400 shadow-sm'
-  }`;
+    }`;
 
   const contactLinks = [
     {
-      href: 'mailto:iheb.r.dev@gmail.com',
+      href: 'mailto:ihebrouini60@gmail.com',
       icon: <span className="material-symbols-outlined text-[22px]">mail</span>,
       label: 'EMAIL ME',
-      value: 'iheb.r.dev@gmail.com',
+      value: 'ihebrouini60@gmail.com',
       target: '_self'
     },
     {
@@ -140,14 +139,12 @@ export default function Contact() {
             <div className="flex flex-col gap-sm mt-xs">
               {contactLinks.map(({ href, icon, label, value, target }) => (
                 <a key={label} href={href} target={target} rel="noreferrer"
-                  className={`glass-panel p-sm rounded-xl flex items-center gap-sm transition-all duration-300 hover-lift ${
-                    isDark ? 'hover:border-white/20' : 'hover:border-brand-blue/20'
-                  }`}>
-                  <div className={`w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0 border ${
-                    isDark
+                  className={`glass-panel p-sm rounded-xl flex items-center gap-sm transition-all duration-300 hover-lift ${isDark ? 'hover:border-white/20' : 'hover:border-brand-blue/20'
+                    }`}>
+                  <div className={`w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0 border ${isDark
                       ? 'bg-white/5 border-white/10 text-primary-fixed-dim'
                       : 'bg-brand-blue/6 border-brand-blue/15 text-brand-blue'
-                  }`}>
+                    }`}>
                     {icon}
                   </div>
                   <div>
@@ -158,18 +155,16 @@ export default function Contact() {
               ))}
             </div>
 
-            <div className={`flex flex-col gap-xs mt-sm border p-sm rounded-xl w-fit ${
-              isDark ? 'bg-white/5 border-white/10' : 'bg-gray-50 border-gray-200'
-            }`}>
+            <div className={`flex flex-col gap-xs mt-sm border p-sm rounded-xl w-fit ${isDark ? 'bg-white/5 border-white/10' : 'bg-gray-50 border-gray-200'
+              }`}>
               <span className={`font-label-caps text-[9px] tracking-widest uppercase ${isDark ? 'text-on-surface-variant' : 'text-gray-400'}`}>DISCORD CLIENT</span>
               <strong className={`font-mono text-[13px] font-bold ${isDark ? 'text-primary-fixed-dim' : 'text-brand-blue'}`}>iheb_dev#1234</strong>
             </div>
           </div>
 
           {/* Right: Contact Form */}
-          <div ref={formRef} className={`md:col-span-7 glass-panel p-md rounded-xl flex flex-col gap-sm ${
-            isDark ? '' : 'border-gray-100'
-          }`}>
+          <div ref={formRef} className={`md:col-span-7 glass-panel p-md rounded-xl flex flex-col gap-sm ${isDark ? '' : 'border-gray-100'
+            }`}>
             <form onSubmit={handleSubmit} className="flex flex-col gap-md">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-md">
                 <div className="flex flex-col gap-xs">
@@ -198,11 +193,10 @@ export default function Contact() {
               </div>
 
               {status.type && (
-                <div className={`p-4 rounded-lg border text-[14px] flex items-center gap-xs ${
-                  status.type === 'success'
+                <div className={`p-4 rounded-lg border text-[14px] flex items-center gap-xs ${status.type === 'success'
                     ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-500'
                     : 'bg-rose-500/10 border-rose-500/30 text-rose-500'
-                }`}>
+                  }`}>
                   <span className="material-symbols-outlined text-[18px]">
                     {status.type === 'success' ? 'check_circle' : 'error'}
                   </span>
